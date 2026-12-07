@@ -1,45 +1,70 @@
 <div align="center">
 
-# UEH — Cơ sở lập trình (C#)
+# 💻 UEH_CSLT_project
 
-> **Kho lưu trữ bài tập thực hành & mini-project môn Cơ sở lập trình**  
-> Đại học Kinh tế TP. Hồ Chí Minh (UEH) • Ngành Kỹ thuật phần mềm
+**Bài tập môn Cơ sở lập trình – C#**
+
+Đại học Kinh tế TP. Hồ Chí Minh (UEH)
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![UEH](https://img.shields.io/badge/UEH-CSLT-005A9C?style=for-the-badge)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
 ---
 
-## Thông tin học phần & sinh viên
+## 👤 Thông tin sinh viên
 
-| Hạng mục | Thông tin |
-| :--- | :--- |
-| **Sinh viên** | Ngô Sỹ Nhân |
-| **MSSV** | `31251023309` |
-| **Mã học phần** | `26C1INF50900505` |
-| **Công nghệ** | C#, .NET, Visual Studio / VS Code |
+| | |
+|---|---|
+| **Họ và tên** | Ngô Sỹ Nhân |
+| **MSSV** | 31251023309 |
+| **Mã học phần** | 26C1INF50900505 |
+| **Trường** | Đại học Kinh tế TP. Hồ Chí Minh (UEH) |
 
----
+## 📖 Giới thiệu
 
-## Danh sách bài tập
+Repository tổng hợp các bài tập thực hành môn **Cơ sở lập trình** bằng ngôn ngữ **C#**, bao gồm bài tập tình huống, bài luyện tập, game console và bài tập về hàm.
 
-| Mã | Thư mục | Trọng tâm kiến thức |
-| :---: | :--- | :--- |
-| **#03** | [`Bài tập #3 - 15 BÀI TÌNH HUỐNG THỰC TẾ`](./B%C3%A0i%20t%E1%BA%ADp%20%233%20-%2015%20B%C3%80I%20T%C3%8CNH%20HU%E1%BB%90NG%20TH%E1%BB%B0C%20T%E1%BA%BE) | Phân tích bài toán thực tế, nhập xuất & xử lý điều kiện |
-| **#04** | [`Bài tập #4 - 15 BÀI LUYỆN TẬP`](./B%C3%A0i%20t%E1%BA%ADp%20%234%20-%2015%20B%C3%80I%20LUY%E1%BB%86N%20T%E1%BA%ACP) | Cấu trúc rẽ nhánh, vòng lặp & rèn tư duy thuật toán |
-| **#05** | [`Bài tập #5 - Game`](./B%C3%A0i%20t%E1%BA%ADp%20%235%20-%20Game) | Thiết kế luồng chơi & tương tác console game bằng C# |
-| **#06** | [`Bài tập #6 - 20 Bài tập hàm C#`](./B%C3%A0i%20t%E1%BA%ADp%20%236%20-%2020%20B%C3%A0i%20t%E1%BA%ADp%20h%C3%A0m%20C%23) | Modular hóa code, tham số, giá trị trả về & tái sử dụng hàm |
+## 📂 Cấu trúc thư mục
 
----
+| Thư mục | Nội dung | Kiến thức chính |
+|---|---|---|
+| `Bài tập #3 - 15 BÀI TÌNH HUỐNG THỰC TẾ` | 15 bài toán tình huống thực tế | [điều kiện, vòng lặp...] |
+| `Bài tập #4 - 15 BÀI LUYỆN TẬP` | 15 bài luyện tập | [mảng, chuỗi...] |
+| `Bài tập #5 - Game` | Game viết bằng C# | [vòng lặp game, xử lý input...] |
+| `Bài tập #6 - 20 Bài tập hàm C#` | 20 bài tập về hàm | [hàm, tham số, đệ quy...] |
 
-## Hướng dẫn chạy dự án
-
-<details>
-<summary><b>1. Clone repository về máy</b></summary>
+## 🚀 Cách chạy
 
 ```bash
-git clone [https://github.com/synhann/UEH_CSLT_project.git](https://github.com/synhann/UEH_CSLT_project.git)
-cd UEH_CSLT_project
+# 1. Clone repository
+git clone https://github.com/synhann/UEH_CSLT_project.git
+
+# 2. Mở thư mục bài tập muốn chạy
+cd "UEH_CSLT_project/Bài tập #5 - Game"
+
+# 3. Chạy project
+dotnet run
+```
+
+> Yêu cầu: cài [.NET SDK](https://dotnet.microsoft.com/download) (hoặc mở file `.sln` bằng Visual Studio).
+
+## 🛠️ Công nghệ
+
+- Ngôn ngữ: C#
+- Nền tảng: .NET Console Application
+- Công cụ: Visual Studio / VS Code, Git, GitHub
+
+## 📬 Liên hệ
+
+- GitHub: [@synhann](https://github.com/synhann)
+- Email: [synhanngo1706@gmail.com]
+
+---
+
+<div align="center">
+⭐ Nếu thấy repo hữu ích, hãy cho mình một sao nhé!
+</div>
